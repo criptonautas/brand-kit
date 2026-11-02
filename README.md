@@ -20,6 +20,7 @@ dist/       ready-to-use files (generated)
 discourse/  images for Discourse's settings (logos, icons, splash, push)
   tema/           the theme component's colour code (dark-mode button violet), for reference
 ghost/      images for Ghost's Design & branding and Newsletter (icon, logos, cover, social)
+authentik/  app icons for the authentik portal (512 px)
 docs/       the page published at criptonautas.co/kit (generated)
 ```
 
@@ -48,6 +49,14 @@ make
 1. Enable the splash image in `/admin/config/upcoming-changes`.
 2. Upload `dist/splash/criptonautas-splash.svg` in the `splash screen image` setting.
 3. Check light and dark mode: colours come from the theme.
+
+## App icons in authentik
+
+`authentik/` holds one icon per portal app, all the same shape: a duotone Paper symbol on a rounded Violeta Tinta `#5814EA` square, 512 px, transparent background, no metadata. Each one repeats the duotone [Phosphor](https://phosphoricons.com) icon in the community's sidebar, so an app reads the same in both places.
+
+Upload each one in authentik as the application's **Icon**. File names are the app names (`comunidad.png`, `videos.png`, `f-trader.png`…).
+
+`discord`, `redlib` and `videos` use Phosphor icons (MIT, notice in `authentik/LICENSE-phosphor.txt`) and `wikiless` the W from [Simple Icons](https://simpleicons.org) (CC0). The Discord, Reddit and Wikipedia logos are their owners' trademarks, used only to identify the service, with no affiliation or endorsement. `make` doesn't rebuild this folder.
 
 ## Automatic covers
 

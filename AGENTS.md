@@ -18,7 +18,7 @@ cairo falls back to another face and the templates come out wrong without failin
 - `dist/` and `docs/` are generated. Edit `src/` and run `make`; never edit them by hand.
 - No metadata in any output: no `<title>`, `aria-label`, `<metadata>` or comments in
   SVGs, no `tEXt`/`tIME`/`pHYs`/`caBX` chunks in PNGs. `kit.py` asserts it for `dist/`;
-  `discourse/` and `ghost/` are not rebuilt by `make`, so check them by hand when replaced.
+  `discourse/`, `ghost/` and `authentik/` are not rebuilt by `make`, so check them by hand when replaced.
 - Colours come from `BRAND`, `NEUTRAL` and `SEMANTIC` in `src/kit.py`. Light-mode accents
   stay at L* ≤ 60; a new value needs its contrast against Paper and `#181719` recalculated.
 - Logo changes follow the acceptance rules in `CONTRIBUTING.md`.

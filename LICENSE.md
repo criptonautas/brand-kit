@@ -34,6 +34,10 @@ Los cambios al logo se proponen a la comunidad (ver `CONTRIBUTING.md`).
 
 Inter Tight y Lora se redistribuyen sin cambios, con su propia licencia (archivos `OFL-*.txt`). No son obra de Criptonautas.
 
+### 5. Íconos de apps (`authentik/`)
+
+Los íconos propios, CC BY-NC-SA 4.0, como las plantillas. Los que parten de Phosphor (`discord`, `redlib`, `videos`) conservan su licencia MIT, cuyo aviso está en `authentik/LICENSE-phosphor.txt`; `wikiless` parte de Simple Icons, CC0. Los logos de Discord, Reddit y Wikipedia son marcas de sus dueños y se usan solo para identificar cada servicio.
+
 ---
 
 ## English
@@ -73,3 +77,7 @@ Changes to the logo are proposed to the community (see `CONTRIBUTING.md`).
 ### 4. Typefaces (`dist/tipografia/`) — SIL Open Font License 1.1
 
 Inter Tight and Lora are redistributed unmodified under their own licence (`OFL-*.txt`). They are not Criptonautas' work.
+
+### 5. App icons (`authentik/`)
+
+Our own icons are CC BY-NC-SA 4.0, like the templates. Those based on Phosphor (`discord`, `redlib`, `videos`) keep its MIT licence, whose notice is in `authentik/LICENSE-phosphor.txt`; `wikiless` is based on Simple Icons, CC0. The Discord, Reddit and Wikipedia logos are their owners' trademarks, used only to identify each service.
