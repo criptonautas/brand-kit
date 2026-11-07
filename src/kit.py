@@ -20,7 +20,7 @@ ROOT = Path(__file__).resolve().parent.parent
 DIST, DOCS = ROOT / 'dist', ROOT / 'docs'
 FONTS = ROOT / 'fonts-src'
 VERSION = '1.3'
-REPO_URL = 'https://github.com/somos-criptonautas/brand-kit'
+REPO_URL = 'https://github.com/criptonautas/brand-kit'
 
 # ---------------------------------------------------------------- colour
 # One table feeds the swatches, the CSS, the JSON tokens and the GIMP palette.

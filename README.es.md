@@ -60,7 +60,7 @@ Se suben en authentik, en cada aplicación, como **Icon**. Los nombres de archiv
 
 ## Portadas automáticas
 
-Las portadas automáticas para los posts de Ghost sin imagen destacada, y para los topics de wiki, curso y glosario de Discourse, las genera [criptonautas-featured-cover](https://github.com/somos-criptonautas/criptonautas-featured-cover), sobre la plantilla 1200×630 de este kit.
+Las portadas automáticas para los posts de Ghost sin imagen destacada, y para los topics de wiki, curso y glosario de Discourse, las genera [criptonautas-featured-cover](https://github.com/criptonautas/criptonautas-featured-cover), sobre la plantilla 1200×630 de este kit.
 
 ## Publicar con nginx
 
@@ -77,7 +77,7 @@ Las rutas de la página son relativas: funciona en `/kit/` o en cualquier otra c
 
 ## Contribuir
 
-Ver [`CONTRIBUTING.md`](CONTRIBUTING.md) para los cambios al kit y la [guía de la organización](https://github.com/somos-criptonautas/.github/blob/main/CONTRIBUTING.md) para las convenciones generales.
+Ver [`CONTRIBUTING.md`](CONTRIBUTING.md) para los cambios al kit y la [guía de la organización](https://github.com/criptonautas/.github/blob/main/CONTRIBUTING.md) para las convenciones generales.
 
 ## Licencia
 

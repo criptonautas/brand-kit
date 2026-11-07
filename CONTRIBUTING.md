@@ -11,7 +11,7 @@ El kit es de la comunidad: cualquiera puede proponer cambios.
 1. Hacer un fork y una rama desde `main`.
 2. Cambiar lo que corresponda en `src/` (nunca editar `dist/` ni `docs/` a mano: se regeneran).
 3. Correr `make` y revisar `docs/index.html`.
-4. Abrir un pull request con capturas del antes y el después. Commits con los prefijos de la [guía de la organización](https://github.com/somos-criptonautas/.github/blob/main/CONTRIBUTING.md) (`FEATURE:`, `FIX:`, `DEV:`, `DOCS:`).
+4. Abrir un pull request con capturas del antes y el después. Commits con los prefijos de la [guía de la organización](https://github.com/criptonautas/.github/blob/main/CONTRIBUTING.md) (`FEATURE:`, `FIX:`, `DEV:`, `DOCS:`).
 
 **Un cambio al logo se acepta solo si:**
 
@@ -34,7 +34,7 @@ The kit belongs to the community: anyone can propose changes.
 
 **Without a GitHub account:** post the proposal at https://comunidad.criptonautas.co with a before/after image.
 
-**With GitHub:** fork and branch off `main`, change `src/` (never hand-edit `dist/` or `docs/`, they are generated), run `make`, review `docs/index.html`, open a pull request with before/after captures. Commit prefixes follow the [organisation guide](https://github.com/somos-criptonautas/.github/blob/main/CONTRIBUTING.md) (`FEATURE:`, `FIX:`, `DEV:`, `DOCS:`).
+**With GitHub:** fork and branch off `main`, change `src/` (never hand-edit `dist/` or `docs/`, they are generated), run `make`, review `docs/index.html`, open a pull request with before/after captures. Commit prefixes follow the [organisation guide](https://github.com/criptonautas/.github/blob/main/CONTRIBUTING.md) (`FEATURE:`, `FIX:`, `DEV:`, `DOCS:`).
 
 **A logo change is accepted only if** the symbol still reads as six figures in one ink, is recognisable at 24 px, its colours follow the page's rules (contrast and greyscale), and no figure sits at the centre or above the others.
 

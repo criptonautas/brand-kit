@@ -60,7 +60,7 @@ Upload each one in authentik as the application's **Icon**. File names are the a
 
 ## Automatic covers
 
-Automatic covers for Ghost posts without a featured image, and for Discourse wiki, course and glossary topics, are made by [criptonautas-featured-cover](https://github.com/somos-criptonautas/criptonautas-featured-cover), on this kit's 1200×630 template.
+Automatic covers for Ghost posts without a featured image, and for Discourse wiki, course and glossary topics, are made by [criptonautas-featured-cover](https://github.com/criptonautas/criptonautas-featured-cover), on this kit's 1200×630 template.
 
 ## Publishing with nginx
 
@@ -77,7 +77,7 @@ Page paths are relative: it works under `/kit/` or any other folder.
 
 ## Contributing
 
-See [`CONTRIBUTING.md`](CONTRIBUTING.md) for changes to the kit and the [organisation guide](https://github.com/somos-criptonautas/.github/blob/main/CONTRIBUTING.md) for general conventions.
+See [`CONTRIBUTING.md`](CONTRIBUTING.md) for changes to the kit and the [organisation guide](https://github.com/criptonautas/.github/blob/main/CONTRIBUTING.md) for general conventions.
 
 ## Licence
 

@@ -1,7 +1,7 @@
 # Brand kit — agent guide
 
 Rules for anyone changing this repo, people and AI agents alike. Org-wide
-conventions (README, licenses, commits) are in the [contributing guide](https://github.com/somos-criptonautas/.github/blob/main/CONTRIBUTING.md).
+conventions (README, licenses, commits) are in the [contributing guide](https://github.com/criptonautas/.github/blob/main/CONTRIBUTING.md).
 
 ## Checks
 
@@ -28,6 +28,6 @@ cairo falls back to another face and the templates come out wrong without failin
 - The name is lettering rebuilt from `src/fuente/logo-original-2023.png`, not a font.
   Don't re-set it in a typeface.
 - The splash animates with CSS transform/opacity only: Discourse strips SMIL.
-- The automatic covers service ([criptonautas-featured-cover](https://github.com/somos-criptonautas/criptonautas-featured-cover))
+- The automatic covers service ([criptonautas-featured-cover](https://github.com/criptonautas/criptonautas-featured-cover))
   copies the `portada-1200x630` geometry and the horizontal lockup. If either changes, update it there too.
 - The ZIP uses a fixed date so rebuilding without changes gives the same bytes.
