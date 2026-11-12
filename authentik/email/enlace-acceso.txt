@@ -1,0 +1,8 @@
+{% load i18n %}{% load humanize %}{% autoescape off %}Hola {{ user.name|default:user.username }},
+
+Usa el enlace para iniciar sesión. No necesitas contraseña.
+
+Iniciar sesión: {{ url }}
+
+El enlace vence en {% language "es" %}{{ expires|timeuntil }}{% endlanguage %} y sirve una sola vez. Si no lo pediste, ignora este mensaje.
+{% endautoescape %}

@@ -1,0 +1,8 @@
+{% load i18n %}{% load humanize %}{% autoescape off %}Hola {{ user.name|default:user.username }},
+
+Pediste cambiar tu contraseña. Usa el enlace para elegir una nueva.
+
+Cambiar contraseña: {{ url }}
+
+El enlace vence en {% language "es" %}{{ expires|timeuntil }}{% endlanguage %}. Si no lo pediste, ignora este mensaje: tu contraseña sigue igual.
+{% endautoescape %}

@@ -1,0 +1,8 @@
+{% load i18n %}{% load humanize %}{% autoescape off %}Hola {{ user.name|default:user.username }},
+
+Este es tu código para iniciar sesión:
+
+{{ token }}
+
+El código vence en {% language "es" %}{{ expires|timeuntil }}{% endlanguage %}. No lo compartas con nadie. Si no lo pediste, ignora este mensaje.
+{% endautoescape %}

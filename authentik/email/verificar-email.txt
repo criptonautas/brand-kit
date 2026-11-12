@@ -1,0 +1,8 @@
+{% load i18n %}{% load humanize %}{% autoescape off %}Hola {{ user.name|default:user.username }},
+
+Gracias por registrarte. Confirma tu correo para activar tu cuenta.
+
+Confirmar correo: {{ url }}
+
+Si no creaste esta cuenta, ignora este mensaje.
+{% endautoescape %}

@@ -20,7 +20,7 @@ dist/       archivos listos para usar (generados)
 discourse/  imágenes para los settings de Discourse (logos, íconos, splash, push)
   tema/           el código de color del componente del tema (violeta de botón oscuro), como referencia
 ghost/      imágenes para Design & branding y Newsletter de Ghost (ícono, logos, portada, social)
-authentik/  íconos de las apps en el portal de authentik (512 px)
+authentik/  íconos de las apps y plantillas de email del portal de authentik
 docs/       la página que se publica en criptonautas.co/kit (generada)
 ```
 
@@ -57,6 +57,12 @@ make
 Se suben en authentik, en cada aplicación, como **Icon**. Los nombres de archivo son los de la app (`comunidad.png`, `videos.png`, `f-trader.png`…).
 
 `discord`, `redlib` y `videos` usan íconos de Phosphor (MIT, aviso en `authentik/LICENSE-phosphor.txt`) y `wikiless` la W de [Simple Icons](https://simpleicons.org) (CC0). Los logos de Discord, Reddit y Wikipedia son marcas de sus dueños: se usan solo para identificar el servicio, sin afiliación ni respaldo. `make` no regenera esta carpeta.
+
+## Emails en authentik
+
+`authentik/email/` tiene los emails en español de los flows de acceso, cada uno en `.html` y su `.txt`: `verificar-email` (registro), `restablecer-clave` (recuperación), `enlace-acceso` (magic link) y `codigo-acceso` (autenticador por email, `{{ token }}`). Usan el botón Violeta Tinta y el lockup horizontal en PNG servido desde cdn-box.criptonautas.co: los clientes de correo no muestran SVG.
+
+Se copian a `custom-templates/` junto al Compose de authentik y se eligen en **Template** de cada Email stage. `make` no regenera esta carpeta.
 
 ## Portadas automáticas
 

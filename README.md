@@ -20,7 +20,7 @@ dist/       ready-to-use files (generated)
 discourse/  images for Discourse's settings (logos, icons, splash, push)
   tema/           the theme component's colour code (dark-mode button violet), for reference
 ghost/      images for Ghost's Design & branding and Newsletter (icon, logos, cover, social)
-authentik/  app icons for the authentik portal (512 px)
+authentik/  app icons and email templates for the authentik portal
 docs/       the page published at criptonautas.co/kit (generated)
 ```
 
@@ -57,6 +57,12 @@ make
 Upload each one in authentik as the application's **Icon**. File names are the app names (`comunidad.png`, `videos.png`, `f-trader.png`…).
 
 `discord`, `redlib` and `videos` use Phosphor icons (MIT, notice in `authentik/LICENSE-phosphor.txt`) and `wikiless` the W from [Simple Icons](https://simpleicons.org) (CC0). The Discord, Reddit and Wikipedia logos are their owners' trademarks, used only to identify the service, with no affiliation or endorsement. `make` doesn't rebuild this folder.
+
+## Emails in authentik
+
+`authentik/email/` holds the Spanish emails for the login flows, each as `.html` plus a matching `.txt`: `verificar-email` (sign-up), `restablecer-clave` (recovery), `enlace-acceso` (magic link) and `codigo-acceso` (Email authenticator, `{{ token }}`). They use the Violeta Tinta button and the horizontal lockup PNG served from cdn-box.criptonautas.co; email clients don't render SVG.
+
+Copy them into `custom-templates/` next to authentik's Compose file and pick each one under **Template** in its Email stage. `make` doesn't rebuild this folder.
 
 ## Automatic covers
 

@@ -1,0 +1,12 @@
+{% load i18n %}{% load humanize %}<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Tu enlace de acceso</title></head>
+<body style="margin:0;padding:32px 16px;background:#F1F1F1;font-family:'Inter Tight',Lato,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;color:#1A1A1A;">
+<div style="max-width:480px;margin:0 auto;background:#FFFFFF;border:1px solid #DEDBD6;border-radius:8px;padding:32px;">
+<img src="https://cdn-box.criptonautas.co/criptonautas-horizontal-color.png" alt="Criptonautas" width="200" style="display:block;width:200px;height:auto;border:0;margin:0 0 24px;">
+<p style="margin:0 0 16px;font-size:16px;">Hola {{ user.name|default:user.username }},</p>
+<p style="margin:0 0 24px;font-size:16px;line-height:1.5;">Usa el enlace para iniciar sesión. No necesitas contraseña.</p>
+<p style="margin:0 0 24px;"><a href="{{ url }}" target="_blank" rel="noopener noreferrer" style="display:inline-block;padding:12px 24px;background:#5814EA;color:#FFFFFF;text-decoration:none;border-radius:6px;font-size:15px;font-weight:600;">Iniciar sesión</a></p>
+<p style="margin:0;font-size:13px;line-height:1.5;color:#5C5852;">Si el botón no funciona, copia este enlace en tu navegador:<br><a href="{{ url }}" style="color:#5814EA;word-break:break-all;">{{ url }}</a></p>
+<p style="margin:24px 0 0;font-size:13px;line-height:1.5;color:#5C5852;">El enlace vence en {% language "es" %}{{ expires|timeuntil }}{% endlanguage %} y sirve una sola vez. Si no lo pediste, ignora este mensaje.</p>
+</div>
+</body></html>
