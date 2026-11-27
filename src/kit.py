@@ -12,6 +12,7 @@ from pathlib import Path
 
 import cairosvg
 
+import diagrama
 import horizontal
 import simbolo
 import splash
@@ -194,6 +195,8 @@ def templates(out):
         files[f'avatar-512-{mode}'] = (
             f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">'
             f'<rect width="512" height="512" fill="{bg}"/>{place(simbolo.svg_flat(pair=fills), 56, 56, s, s)}</svg>\n')
+
+    files['diagrama-1200x600'] = diagrama.ejemplo(PAPER, INK, simbolo.VIOLET, UI['light']['bg'])
 
     for name, svg in files.items():
         (out / f'{name}.svg').write_text(sin_meta(svg))

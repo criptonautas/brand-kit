@@ -110,6 +110,7 @@ TEMPLATE_NAMES = {
     'banner-1500x500-oscuro': ('Banner de la comunidad, oscuro', 'Community banner, dark'),
     'banner-blog-1500x500-claro': ('Banner del blog, claro', 'Blog banner, light'),
     'banner-blog-1500x500-oscuro': ('Banner del blog, oscuro', 'Blog banner, dark'),
+    'diagrama-1200x600': ('Diagrama explicativo', 'Explainer diagram'),
 }
 
 CSS = """
@@ -362,13 +363,27 @@ def render(version, fecha, repo, brand, shape_dk, button_dk, neutral, semantic, 
 <div class="rule"><h3>{t('1 · Tinta y trama', '1 · Ink & halftone')}</h3>{blk('Portadas y artículos. Línea de tinta imperfecta, sombreado con trama, un solo acento.', 'Covers and articles. Imperfect ink line, halftone shading, one accent.')}</div>
 <div class="rule"><h3>{t('2 · Retícula apagada', '2 · Muted grid')}</h3>{blk('Infografías y datos. Geometría que estructura: la retícula es el eje. Debe leerse sin color.', 'Infographics and data. Geometry that does the structuring: the grid is the axis. Must read without colour.')}</div>
 <div class="rule"><h3>{t('3 · Secuencia', '3 · Sequence')}</h3>{blk('Procesos y pasos. Boceto suelto, 3 a 5 cuadros numerados.', 'Processes and steps. Loose sketch, 3 to 5 numbered frames.')}</div>
+<div class="rule"><h3>{t('4 · Diagrama', '4 · Diagram')}</h3>{blk('Esquemas, ciclos, flujos y carriles. Cajas planas de esquinas rectas con borde Ink y una sombra dura de Ink sin desenfoque. Una sola caja en Violeta Tinta.', 'Schemes, loops, flows and lanes. Flat square-cornered boxes with an Ink border and a hard, unblurred Ink shadow. Only one box in Violeta Tinta.')}</div>
 </div>
+<h3>{t('Diagramas', 'Diagrams')}</h3>
+<ul class="tight">
+<li>{t('Fondo Paper, cajas <code>#F8F8F8</code>, borde de 2,5 px y sombra desplazada 6 px abajo a la derecha, ambos en Ink.',
+       'Paper ground, <code>#F8F8F8</code> boxes, a 2.5 px border and a shadow offset 6 px down and right, both in Ink.')}</li>
+<li>{t('Violeta Tinta marca la respuesta, una vez por diagrama. Rojo Óxido, el contraejemplo. Los grupos van en el acento al 15 % sobre Paper; las zonas abiertas, en trama Halftone.',
+       'Violeta Tinta marks the answer, once per diagram. Rojo Óxido, the counter-example. Groups take the accent at 15 % over Paper; open areas, Halftone dots.')}</li>
+<li>{t('Inter Tight: títulos de caja en 800 y mayúsculas, descripciones en 400 y tipo oración.',
+       'Inter Tight: box titles at 800 in capitals, descriptions at 400 in sentence case.')}</li>
+<li>{t('Flechas rectas y ortogonales con punta llena. Se dibujan en SVG, con el texto escrito a mano.',
+       'Straight, orthogonal arrows with solid heads. Drawn in SVG, with the text typed by hand.')}</li>
+<li>{t('La sombra dura y las esquinas rectas son solo de los diagramas: el logo nunca lleva sombra y las capturas siguen con rectángulos redondeados.',
+       'The hard shadow and square corners belong to diagrams only: the logo never takes a shadow and screenshots keep rounded rectangles.')}</li>
+</ul>
 <div class="rules">
 <div class="rule"><h3>{t('Siempre', 'Always')}</h3><ul class="tight">
 <li>{t('Ink sobre Paper, con los acentos de la paleta.', 'Ink on Paper, with the palette’s accents.')}</li>
 <li>{t('El texto lo agrega un humano, en Inter Tight, sobre una placa Paper.', 'Text is added by a human, in Inter Tight, on a Paper plate.')}</li>
-<li>{t('Capturas y gráficos: Violeta Tinta marca lo importante, Rojo Óxido el contraejemplo. Rectángulos redondeados y flechas rectas.',
-       'Screenshots and charts: Violeta Tinta marks what matters, Rojo Óxido the counter-example. Rounded rectangles and straight arrows.')}</li>
+<li>{t('Capturas y gráficos: Violeta Tinta marca lo importante, Rojo Óxido el contraejemplo. Rectángulos redondeados y flechas rectas. Los diagramas tienen sus reglas, arriba.',
+       'Screenshots and charts: Violeta Tinta marks what matters, Rojo Óxido the counter-example. Rounded rectangles and straight arrows. Diagrams have their own rules, above.')}</li>
 <li>{t('Los datos reales se dibujan o se capturan, nunca se generan con IA.', 'Real data is drawn or captured, never AI-generated.')}</li>
 </ul></div>
 <div class="rule"><h3>{t('Nunca', 'Never')}</h3><ul class="tight">
