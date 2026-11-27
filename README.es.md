@@ -21,6 +21,7 @@ discourse/  imágenes para los settings de Discourse (logos, íconos, splash, pu
   tema/           el código de color del componente del tema (violeta de botón oscuro), como referencia
 ghost/      imágenes para Design & branding y Newsletter de Ghost (ícono, logos, portada, social)
 authentik/  íconos de las apps y plantillas de email del portal de authentik
+keila/      estilos de la plantilla de newsletter de Keila
 docs/       la página que se publica en criptonautas.co/kit (generada)
 ```
 
@@ -62,7 +63,13 @@ Se suben en authentik, en cada aplicación, como **Icon**. Los nombres de archiv
 
 `authentik/email/` tiene los emails en español de los flows de acceso, cada uno en `.html` y su `.txt`: `verificar-email` (registro), `restablecer-clave` (recuperación), `enlace-acceso` (magic link) y `codigo-acceso` (autenticador por email, `{{ token }}`). Usan el botón Violeta Tinta y el lockup horizontal en PNG servido desde cdn-box.criptonautas.co: los clientes de correo no muestran SVG.
 
+`authentik/brand.css` es la hoja que se pega en **System → Brands → Custom CSS**: authentik la adopta en el shadow root de cada componente y en el head de las páginas que arma en el servidor, por eso las reglas para esas páginas empiezan con `:root`.
+
 Se copian a `custom-templates/` junto al Compose de authentik y se eligen en **Template** de cada Email stage. `make` no regenera esta carpeta.
+
+## Newsletter en Keila
+
+`keila/styles.css` pisa la plantilla hybrid de Keila (campañas de bloques y Markdown): cuerpo a 18 px, enlaces y botones Violeta Tinta, filete de citas Rojo Óxido y la misma tarjeta blanca sobre `#F1F1F1` que los emails de authentik. Keila la combina con sus valores por defecto, así que solo cambian estas reglas. Se manda como `styles` con `PATCH /api/v1/templates/{id}`, o se copian los valores en el editor de estilos de la plantilla. Las campañas MJML y HTML no la usan. `make` no regenera esta carpeta.
 
 ## Portadas automáticas
 

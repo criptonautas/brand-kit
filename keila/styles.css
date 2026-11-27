@@ -1,0 +1,81 @@
+body {
+    font-family: 'Inter Tight', Lato, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    color: #1A1A1A;
+    font-size: 18px;
+    line-height: 30px;
+}
+
+.email-bg {
+    background-color: #F1F1F1;
+}
+
+#content {
+    background-color: #FFFFFF;
+    color: #1A1A1A;
+    line-height: 30px;
+    box-shadow: none;
+    border: 1px solid #DEDBD6;
+}
+
+.block > td {
+    line-height: 30px;
+}
+
+a {
+    color: #5814EA;
+}
+
+h1 {
+    font-size: 34px;
+    line-height: 42px;
+    color: #14110F;
+}
+
+h2 {
+    font-size: 27px;
+    line-height: 35px;
+    color: #14110F;
+}
+
+h3 {
+    font-size: 22px;
+    line-height: 30px;
+    color: #14110F;
+}
+
+hr {
+    border-color: #DEDBD6;
+    opacity: 1;
+}
+
+.block--button .button-td {
+    background-color: #5814EA;
+    border-radius: 6px;
+}
+
+.block--button .button-a {
+    color: #FFFFFF;
+    font-size: 17px;
+    line-height: 17px;
+    font-weight: 600;
+    padding: 15px 24px;
+}
+
+.block--quote blockquote, .block--quote figcaption {
+    border-color: #E5500A;
+}
+
+.block--quote blockquote {
+    font-size: 24px;
+    line-height: 34px;
+}
+
+#footer td {
+    color: #5C5852;
+    font-size: 14px;
+    font-weight: normal;
+}
+
+#footer td a {
+    color: #5C5852;
+}
