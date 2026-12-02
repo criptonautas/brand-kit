@@ -360,7 +360,7 @@ def render(version, fecha, repo, brand, shape_dk, button_dk, neutral, semantic, 
      '<strong>Situations are illustrated, not individuals.</strong> Silhouettes, hands, crowds, objects and symbols. '
      'Never an authority figure or a recognisable face: this is the rule that most sets the community apart.')}
 <div class="rules">
-<div class="rule"><h3>{t('1 · Tinta y trama', '1 · Ink & halftone')}</h3>{blk('Portadas y artículos. Línea de tinta imperfecta, sombreado con trama, un solo acento.', 'Covers and articles. Imperfect ink line, halftone shading, one accent.')}</div>
+<div class="rule"><h3>{t('1 · Tinta y trama', '1 · Ink & halftone')}</h3>{blk('Portadas y artículos. Línea de tinta imperfecta, sombreado con trama, un solo acento. Formas planas con detalle intermedio. Las personas son sólidas: contorno de tinta, pelo y ropa en tonos planos, manos haciendo algo, sin rostro visible. Picado diagonal, nunca en primera persona.', 'Covers and articles. Imperfect ink line, halftone shading, one accent. Flat shapes with a middle level of detail. People are solid: ink outline, flat tones for hair and clothes, hands doing something, no visible face. High diagonal view, never first person.')}</div>
 <div class="rule"><h3>{t('2 · Retícula apagada', '2 · Muted grid')}</h3>{blk('Infografías y datos. Geometría que estructura: la retícula es el eje. Debe leerse sin color.', 'Infographics and data. Geometry that does the structuring: the grid is the axis. Must read without colour.')}</div>
 <div class="rule"><h3>{t('3 · Secuencia', '3 · Sequence')}</h3>{blk('Procesos y pasos. Boceto suelto, 3 a 5 cuadros numerados.', 'Processes and steps. Loose sketch, 3 to 5 numbered frames.')}</div>
 <div class="rule"><h3>{t('4 · Diagrama', '4 · Diagram')}</h3>{blk('Esquemas, ciclos, flujos y carriles. Cajas planas de esquinas rectas con borde Ink y una sombra dura de Ink sin desenfoque. Una sola caja en Violeta Tinta.', 'Schemes, loops, flows and lanes. Flat square-cornered boxes with an Ink border and a hard, unblurred Ink shadow. Only one box in Violeta Tinta.')}</div>
@@ -391,6 +391,7 @@ def render(version, fecha, repo, brand, shape_dk, button_dk, neutral, semantic, 
 <li>{t('Cohetes, lunas, autos de lujo, toros y osos, robots.', 'Rockets, moons, supercars, bulls and bears, robots.')}</li>
 <li>{t('Texto escrito por un generador de imágenes.', 'Text written by an image generator.')}</li>
 <li>{t('Alguien que pueda leerse como "el experto".', 'Anyone who could read as "the expert".')}</li>
+<li>{t('Personas fantasma: siluetas grises vacías o caras tapadas de negro.', 'Ghost people: empty grey silhouettes or faces blacked out.')}</li>
 </ul></div>
 </div>
 </div></section>
