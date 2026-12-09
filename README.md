@@ -12,6 +12,7 @@ src/        the code that builds every file
   nombre.py       the name "Criptonautas", rebuilt from the 2023 PNG (src/fuente/)
   horizontal.py   symbol + name
   splash.py       loading animation for Discourse
+  diagrama.py     the explainer-diagram template (plantillas/diagrama-1200x600)
   kit.py          builds dist/, the ZIP and the page
   pagina.py       the page's HTML
   discourse.json  Discourse theme colour scheme

@@ -12,6 +12,7 @@ src/        el código que genera cada archivo
   nombre.py       el nombre "Criptonautas", reconstruido del PNG de 2023 (src/fuente/)
   horizontal.py   símbolo + nombre
   splash.py       animación de carga para Discourse
+  diagrama.py     la plantilla de diagrama explicativo (plantillas/diagrama-1200x600)
   kit.py          arma dist/, el ZIP y la página
   pagina.py       el HTML de la página
   discourse.json  esquema de color del tema de Discourse
