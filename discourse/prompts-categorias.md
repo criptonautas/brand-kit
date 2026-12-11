@@ -34,5 +34,5 @@ fotorrealismo, render 3D, volumen, sombra, degradado, brillo, neón, resplandor,
 | Curso | `SÍMBOLO: una brújula circular sobre un mapa plegado en tres paneles; la aguja es el acento violeta.` |
 | Análisis técnico | `SÍMBOLO: un compás de dibujo técnico abierto sobre una cuadrícula de líneas finas; el arco trazado es el acento violeta.` |
 | En la mira | `SÍMBOLO: un faro de silueta simple con dos haces dibujados como bandas planas y rectas hacia los lados; los haces son el acento violeta.` |
-| Líderes | `SÍMBOLO: un libro de registro cerrado con un sello circular estampado en la tapa; el sello es el acento violeta.` |
+| Agoristas | `SÍMBOLO: un libro de registro cerrado con un sello circular estampado en la tapa; el sello es el acento violeta.` |
 | Coaching | `SÍMBOLO: una antena de transmisión de silueta simple con tres arcos concéntricos a un lado; los arcos son el acento violeta.` |
