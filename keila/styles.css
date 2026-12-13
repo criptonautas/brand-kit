@@ -79,3 +79,25 @@ hr {
 #footer td a {
     color: #5C5852;
 }
+
+/* Campañas Markdown: botón (#### [texto](url)) y pie */
+h4 > a, div.keila-button {
+    background-color: #5814EA;
+    border-radius: 6px;
+}
+
+h4 > a, div.keila-button a {
+    color: #FFFFFF;
+    font-size: 17px;
+    font-weight: 600;
+}
+
+#signature td {
+    color: #5C5852;
+    font-size: 14px;
+    font-weight: normal;
+}
+
+#signature td a {
+    color: #5C5852;
+}
